@@ -1,0 +1,7 @@
+*.log
+.DS_Store
+tasks.json
+.env
+.git
+.gitignore
+CONTRIBUTING.md
